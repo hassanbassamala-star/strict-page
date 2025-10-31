@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    background-image: linear-gradient(rgba(0,0,0,0.295)),url(headerpg.png.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+.nav{
+    height: 75px;
+    width: 100%;
+    background-color: black;
+}
+.logo a{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: arial;
+    font-size: 35px;
+    color: white;
+    font-weight: bold;
+    position: relative;
+    top: 14px;
+    left: 65px;   
+}
+.man-nav{
+    float: right;
+}
+.main-nav ul{
+    margin-top: 10px;
+}
+.main-nav ul li{
+    display: inline;
+}
+.main-nav ul li a{
+    font-size: 16px;
+    font-family: arial;
+    font-weight: bold;
+    margin-right: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    float: right;
+    position: relative;
+    bottom: 19px;
+    right: 20px;
+}
+.main-nav ul li a:hover{
+    background-color: yellowgreen;
+}
+.hero{
+    text-align: center;
+}
+.hero h1{
+    font-size: 130px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    text-transform: uppercase;
+    color: white;
+    position: relative;
+    top: 100px;
+}
+.hero p{
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: 250px;
+    color: white;
+    width: 1000px;
+    left: 500px;
+}
+.hero hr{
+    color: rgb(15, 170, 209);
+    width: 50%;
+    position: relative;
+    left: 500px;
+    top: 200px;
+}
+.hero h3{
+    color: white;
+    position: relative;
+    top: 500px;
+    font-size: 35px;
+    border: solid rgb(15, 170, 209) 1px;
+    width: 250px;
+    left: 850px;
+}
+.hero h3 a{
+    text-decoration: none;
+    color: white;
+}
+.design{
+    padding: 30px;
+    text-align: center;
+    background-color: rgb(240, 233, 233);
+}
+.design h2{
+    color: black;
+    font-size: 30px;
+    text-transform: capitalize;
+}
+.design p{
+    padding: 50px;
+    color: rgb(54, 50, 50);
+}
+.icon{
+    float: left;
+    position: relative;
+    left: 320px;
+    top: 50px;
+}
+.icon h4{
+    font-size: 25px;
+    position: relative;
+    left: -50px;
+    text-transform: capitalize;
+}
+.icon p{
+    position: relative;
+    right: 170px;
+    padding: 20px;
+}
+.gallary h3{
+    position: relative;
+    top: 300px;
+    right: 800px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+.gallary p{
+    position: relative;
+    top: 400px;
+    right: 680px;
+    font-size: 16px;
+}
+.img{
+    position: relative;
+    top: 200px;
+    left: 300px;
+    margin: 70px;
+}
+.imges{
+    position: relative;
+    top: 100px;
+    left: 230px;
+    margin: 140px;
+}
+.k{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url(./WhatsApp\ Image\ 2025-10-04\ at\ 08.27.01_f1bf75c6.jpg ) center/cover no-repeat; /* غيري الصورة هنا */
+  min-height: 100vh;
+  color: white;
+  background-repeat: no-repeat;
+}
+
+.form-box {
+  background: rgba(0, 0, 0, 0.5); 
+  width: 100vw;       
+  height: 60px;
+  box-sizing: border-box;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
+  position: relative;
+  top: 150px;
+}
+
+
+.form-box h2 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+
+.form-box p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 60%;
+  max-width: 600px;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.2); 
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.checkbox-container input {
+  appearance: none; 
+  width: 20px;
+  height: 20px;
+  border: 2px solid white;
+  border-radius: 4px;
+  margin-right: 8px;
+  background-color: transparent;
+  position: relative;
+}
+
+.checkbox-container input:checked::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+
+button {
+  width: 60%;
+  max-width: 600px;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: lightgray;
+}
+@media (max-width: 600px) {
+  input[type="text"],
+  input[type="email"],
+  textarea,
+  button {
+    width: 90%;
+  }
+}  
+
+                                                                           
